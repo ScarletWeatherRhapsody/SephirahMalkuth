@@ -15,5 +15,4 @@
 
 <p align="center"><audio controls>
  <source src="https://scarletweatherrhapsody.nekoweb.org/audio/Darkening%20Dusk.mp3" type="audio/mpeg">
-  Your browser does not support the audio tag.
 </audio></p>
